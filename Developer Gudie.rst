@@ -1,5 +1,5 @@
 
-Welcome to the **Developer Guide** for `Grader Service <https://github.com/TU-Wien-dataLAB/Grader-Service>`!
+Welcome to the **Developer Guide** for `Grader Service <https://github.com/TU-Wien-dataLAB/Grader-Service>`_!
 
 Developer Guide provides developers with comprehensive software information, which they utilize to understand, develop and interact with *Grader Service*.
 
