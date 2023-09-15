@@ -158,7 +158,8 @@ To exectute tests, run following command line:
     jlpm test
 
 Integration tests
-^^^^^^^^^^^^^^^^^^
+------------------
+
 Integration Tests are found in ``grader_labextension/ui-tests`` directory.
 This extension uses `Playwright <https://playwright.dev/docs/intro/>`_ for integration (user-level tests). More precisely, the Jupyterlab helper `Galata <https://github.com/jupyterlab/jupyterlab/tree/master/galata>`_ is used to handle testing extension in JupyterLab.
 
@@ -166,7 +167,7 @@ The Playwright configuration is found in `playwright.config.js <https://github.c
 The JupyterLab server configuration to use for the integration test is defined in `jupyter_server_test_config <https://github.com/TU-Wien-dataLAB/Grader-Service/blob/main/grader_labextension/ui-tests/jupyter_server_test_config.py>`_.
 
 Runing the tests
------------------
+^^^^^^^^^^^^^^^^
 
 .. note::
     All commands are executed from the root directory.
@@ -201,7 +202,7 @@ Make sure that extension is installed in Jupyterlab!
 The results will be shown in the terminal. In case of any test failures, the test report will be opened in your browser at the end of the tests execution. Refer to `Playwright documentation <https://playwright.dev/docs/test-reporters#html-reporter>`_ for configuring that behaviour.
 
 Update the tests snapshots
----------------------------
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 If you are comparing snapshots to validate your tests, you may need to update
 the reference snapshots stored in the repository. To do that, you need to:
@@ -234,7 +235,7 @@ the reference snapshots stored in the repository. To do that, you need to:
     type ``please update playwright snapshots`` to trigger the update by a bot on the CI. Once the bot has computed new snapshots, it will commit them to the PR branch.
 
 Create integration tests
---------------------------
+^^^^^^^^^^^^^^^^^^^^^^^^
 
 1. Compile the extension:
 
@@ -267,7 +268,7 @@ Create integration tests
     jlpm playwright codegen localhost:8888
 
 Debugging integration tests
-----------------------------
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 To debug tests, a good way is to use the Playwright inspector tool:
 
@@ -295,7 +296,7 @@ To debug tests, a good way is to use the Playwright inspector tool:
     jlpm playwright test --debug
 
 Upgrade Playwright and the browsers
--------------------------------------
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 To update the web browser versions, you must update the package ``@playwright/test``:
 
@@ -306,16 +307,13 @@ To update the web browser versions, you must update the package ``@playwright/te
     jlpm playwright install
 
 Grader Labextension Release
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Making a new release of ``grader_labextension``
-------------------------------------------------
+----------------------------
 
 The Grader Labextension can be published to ``PyPI`` and ``npm`` manually or using the `Jupyter Releaser <https://github.com/jupyter-server/jupyter_releaser).
 >`_.
 
 Manual release as Python package
----------------------------------
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 This extension can be distributed as Python packages. All of the Python
 packaging instructions are in the `pyproject.toml <https://github.com/TU-Wien-dataLAB/Grader-Service/blob/main/grader_labextension/pyproject.toml>`_ file to wrap your extension in a Python package. 
@@ -365,7 +363,7 @@ To upload the built package to ``PyPi``, execute:
     twine upload dist/*
 
 Manual release as NPM package
-------------------------------
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 To publish the frontend part of the extension as a NPM package, execute following commands:
 
@@ -375,6 +373,7 @@ To publish the frontend part of the extension as a NPM package, execute followin
     npm publish --access public
 
 Automated releases with Jupyter Releaser
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 The extension repository should already be compatible with the Jupyter Releaser.
 
