@@ -1,8 +1,8 @@
 Grader Labextension is a JupyterLab extension that allows users with the role of *instructor/tutor* to upload, monitor, and grade assignments for students. 
 Students who are enrolled in a lecture that uses Jupyter as a service can work on their assignments, submit them, and view their scores.
 
-* For detailed information on how to use Grader Labextension as an instructor, refer to the `Instrucor Guide <https://grader-service.readthedocs.io/en/latest/instructor_guide.html>_`.
-* For detailed information on how to use Grader Labextension as a student, refer to the `Student Guide <https://grader-service.readthedocs.io/en/latest/student_guide.html>_`.
+* For detailed information on how to use Grader Labextension as an instructor, refer to the `Instrucor Guide <https://grader-service.readthedocs.io/en/latest/instructor_guide.html>`_.
+* For detailed information on how to use Grader Labextension as a student, refer to the `Student Guide <https://grader-service.readthedocs.io/en/latest/student_guide.html>`_.
 
 This extension is composed of a Python package named ``grader_labextension`` for the server extension and a NPM package named ``grader-labextension`` for the frontend extension.
 
@@ -71,7 +71,7 @@ Development Installation
 
 
 .. note:: 
-    The ``jlpm`` is Jupyterlab's pinned version of `yarn <https://yarnpkg.com/>_` that is installed with JupyterLab. You may use ``yarn`` or ``npm`` instead of ``jlpm`` if further steps.
+    The ``jlpm`` is Jupyterlab's pinned version of `yarn <https://yarnpkg.com/>`_ that is installed with JupyterLab. You may use ``yarn`` or ``npm`` instead of ``jlpm`` if further steps.
 
 
 * Navigate to ``grader_labextension`` directory and install package in development mode:
@@ -163,7 +163,7 @@ Integration tests
 Integration Tests are found in ``grader_labextension/ui-tests`` directory.
 This extension uses `Playwright <https://playwright.dev/docs/intro/>`_ for integration (user-level tests). More precisely, the Jupyterlab helper `Galata <https://github.com/jupyterlab/jupyterlab/tree/master/galata>`_ is used to handle testing extension in JupyterLab.
 
-The Playwright configuration is found in `playwright.config.js <https://github.com/TU-Wien-dataLAB/Grader-Service/blob/main/grader_labextension/ui-tests/playwright.config.js>_`.
+The Playwright configuration is found in `playwright.config.js <https://github.com/TU-Wien-dataLAB/Grader-Service/blob/main/grader_labextension/ui-tests/playwright.config.js>`_.
 The JupyterLab server configuration to use for the integration test is defined in `jupyter_server_test_config <https://github.com/TU-Wien-dataLAB/Grader-Service/blob/main/grader_labextension/ui-tests/jupyter_server_test_config.py>`_.
 
 Runing the tests
@@ -309,8 +309,7 @@ To update the web browser versions, you must update the package ``@playwright/te
 Grader Labextension Release
 ----------------------------
 
-The Grader Labextension can be published to ``PyPI`` and ``npm`` manually or using the `Jupyter Releaser <https://github.com/jupyter-server/jupyter_releaser).
->`_.
+The Grader Labextension can be published to ``PyPI`` and ``npm`` manually or using the `Jupyter Releaser <https://github.com/jupyter-server/jupyter_releaser>`_.
 
 Manual release as Python package
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
