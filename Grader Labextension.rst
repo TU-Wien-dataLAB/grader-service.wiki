@@ -10,6 +10,7 @@ To install Grader Labextension, make sure you have JupyterLab installed on your 
 
 Requirements
 ^^^^^^^^^^^^
+
 .. code-block:: bash
     JupyterHub>=4.0.0
 
@@ -17,6 +18,7 @@ Installation
 -------------
 
 To install Grader labextension, execute:
+
 .. code-block:: bash
     pip install grader_labextension
 
