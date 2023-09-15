@@ -17,3 +17,7 @@ The application consists of three main components:
 Table of Contents
 ------------------
 
+.. toctree::
+   :maxdepth: 2
+
+   Initiallisation
