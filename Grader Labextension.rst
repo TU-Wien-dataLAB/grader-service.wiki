@@ -12,6 +12,7 @@ Requirements
 ^^^^^^^^^^^^
 
 .. code-block:: bash
+
     JupyterHub>=4.0.0
 
 Installation
@@ -20,6 +21,7 @@ Installation
 To install Grader labextension, execute:
 
 .. code-block:: bash
+
     pip install grader_labextension
 
 Uninstall
@@ -27,6 +29,7 @@ Uninstall
 
 To remove Grader Labextension, execute:
 .. code-block:: bash
+
     pip uninstall grader_labextension
 
 After a successful installation, you will be able to see two additional tabs (Assignments and Course Management) when running JupyterHub, provided you have the role of an instructor:
@@ -49,6 +52,7 @@ Troubleshoot
 If you are seeing the frontend extension, but it is not working, check if the server extension is enabled:
 
 .. code-block:: bash
+
     jupyter server extension list
 
 If the server extension is installed and enabled, but you are not seeing the frontend extension, check whether frontend extension is installed:
@@ -69,26 +73,31 @@ Grader Labextension Development Installation
 * Navigate to ``grader_labextension`` directory and install package in development mode:
 
 .. code-block:: bash
+
     pip install -e .
 
 * Link your development version of the extension with JupyterLab:
 
 .. code-block:: bash
+
     jupyter labextension develop . --overwrite
 
 * Server extension must be manually installed in development mode:
 
 .. code-block:: bash
+
     jupyter server extension enable grader_labextension
 
 * Rebuild extension TypeScript source after making changes:
 
 .. code-block:: bash
+
     jlpm build
 
 You can watch the source directory and run JupyterLab at the same time in different terminals to watch for changes in the extension's source and automatically rebuild the extension.
 
 .. code-block:: bash
+
     # Watch the source directory in one terminal, automatically rebuilding when changes are made
     jlpm watch
     # Run JupyterHub instance in another terminal
@@ -99,6 +108,7 @@ With the watch command running, every saved change will immediately be built loc
 By default, the ``jlpm build`` command generates the source maps for this extension to make it easier to debug using the browser dev tools. To also generate source maps for the JupyterLab core extensions, you can run the following command:
 
 .. code-block:: bash
+
     jupyter lab build --minimize=False
 
 Development Uninstall
@@ -107,12 +117,14 @@ Development Uninstall
 * Server extension must be manually disabled in developer mode:
 
 .. code-block:: bash
+
     jupyter server extension disable grader_labextension
     pip uninstall grader_labextension
 
 * In developer mode, you will also need to remove the symlink created by ``jupyter labextension develop`` command. To find out where ``labextensions`` directory is located, run:
 
 .. code-block:: bash
+
     jupyter labextension list
 
 * Now remove the symlink named ``grader-labextension`` within that folder.
@@ -126,6 +138,7 @@ Server tests
 This extension is using `Pytest <https://docs.pytest.org/>`_ for python code test. To run them, execute:
 
 .. code-block:: bash 
+
     pytest -vv -r ap --cov grader_labextension
 
 Frontend tests
@@ -136,6 +149,7 @@ This extension is using `Jest <https://jestjs.io/>`_ for JavaScript code testing
 To exectute tests, run following command line:
 
 .. code-block:: bash
+
     jlpm
     jlpm test
 
@@ -157,6 +171,7 @@ To run the tests, you need to:
 1. Compile the extension:
 
 .. code-block:: bash
+
     jlpm install
     jlpm build:prod
 
@@ -165,6 +180,7 @@ Make sure that extension is installed in Jupyterlab!
 2. Install test dependencies (needed only once):
 
 .. code-block:: bash
+    
     cd ./ui-tests
     jlpm install
     jlpm playwright install
@@ -173,6 +189,7 @@ Make sure that extension is installed in Jupyterlab!
 3. Execute the `Playwright <https://playwright.dev/docs/intro/>`_ for integration (user-level tests). More precisely, the Jupyterlab helper `Galata <https://github.com/jupyterlab/jupyterlab/tree/master/galata>`_ tests.
 
 .. code-block:: bash
+
     cd ./ui-tests
     jlpm playwright test
 
@@ -187,12 +204,14 @@ the reference snapshots stored in the repository. To do that, you need to:
 1. Compile the extension:
 
 .. code-block:: bash
+
     jlpm install
     jlpm build:prod
 
 2. Install test dependencies (needed only once):
 
 .. code-block:: bash
+
     cd ./ui-tests
     jlpm install
     jlpm playwright install
@@ -201,6 +220,7 @@ the reference snapshots stored in the repository. To do that, you need to:
 3. Execute Playwright command:
 
 .. code-block:: bash
+
     cd ./ui-tests
     jlpm playwright test -u
 
@@ -214,12 +234,14 @@ Create integration tests
 1. Compile the extension:
 
 .. code-block:: bash
+
     jlpm install
     jlpm build:prod
 
 2. Install test dependencies (needed only once):
 
 .. code-block:: bash
+
     cd ./ui-tests
     jlpm install
     jlpm playwright install
@@ -228,12 +250,14 @@ Create integration tests
 3. Start the server:
 
 .. code-block:: bash
+
     cd ./ui-tests
     jlpm start
 
 4. Execute the `Playwright code generator <https://playwright.dev/docs/codegen>`_ in **another terminal**:
 
 .. code-block:: bash
+
     cd ./ui-tests
     jlpm playwright codegen localhost:8888
 
@@ -245,12 +269,14 @@ To debug tests, a good way is to use the Playwright inspector tool:
 1. Compile the extension:
 
 .. code-block:: bash
+
     jlpm install
     jlpm build:prod
 
 2. Install test dependencies (needed only once):
 
 .. code-block:: bash
+
     cd ./ui-tests
     jlpm install
     jlpm playwright install
@@ -259,6 +285,7 @@ To debug tests, a good way is to use the Playwright inspector tool:
 3. Execute Playwright tests in `debug mode <https://playwright.dev/docs/debug>`_:
 
 .. code-block:: bash
+
     cd ./ui-tests
     jlpm playwright test --debug
 
@@ -268,6 +295,7 @@ Upgrade Playwright and the browsers
 To update the web browser versions, you must update the package ``@playwright/test``:
 
 .. code-block:: bash
+
     cd ./ui-tests
     jlpm up "@playwright/test"
     jlpm playwright install
@@ -293,28 +321,33 @@ Before generating a package, you first need to install some tools:
 
 
 .. code:: bash 
+
     pip install build twine hatch
 
 
 Bump the version using ``hatch``. By default this will create a tag. See documentation of `hatch-nodejs-version <https://github.com/agoose77/hatch-nodejs-version#semver>`_ for more details.
 
 .. code-block:: bash
+
     hatch version <new-version>
 
 
 Make sure to clean up all the development files before building the package:
 
 .. code-block:: bash
+
     jlpm clean:all
 
 You also need to clean up the local git repository:
 
 .. code-block:: bash
+
     git clean -dfX
 
 To create a Python source package (``.tar.gz``) and the binary package (``.whl``) in the ``dist/`` directory, execute:
 
 .. code-block:: bash
+
     python -m build
 
 .. warning::
@@ -323,6 +356,7 @@ To create a Python source package (``.tar.gz``) and the binary package (``.whl``
 To upload the built package to ``PyPi``, execute:
 
 .. code-block:: bash
+
     twine upload dist/*
 
 Manual release as NPM package
@@ -331,6 +365,7 @@ Manual release as NPM package
 To publish the frontend part of the extension as a NPM package, execute following commands:
 
 .. code-block:: bash
+
     npm login
     npm publish --access public
 
@@ -342,7 +377,7 @@ For more information refer to Jupyter releaser `workflow documentation <https://
 
 Here is a summary of the steps to cut a new release:
 
-1. Add `ADMIN_GITHUB_TOKEN`, `PYPI_TOKEN` and `NPM_TOKEN` to the `GitHub Secrets <https://docs.github.com/en/actions/security-guides/encrypted-secrets>`_ in the repository
+1. Add ``ADMIN_GITHUB_TOKEN``, ``PYPI_TOKEN`` and ``NPM_TOKEN`` to the `GitHub Secrets <https://docs.github.com/en/actions/security-guides/encrypted-secrets>`_ in the repository
 2. Go to the Actions panel
 3. Run the "Step 1: Prep Release" workflow
 4. Check the draft changelog
