@@ -1,2 +1,0 @@
-Grader Service Installation
-===========================

@@ -1,5 +1,3 @@
-Developer Guide
-===============
 
 Welcome to the **Developer Guide** for `Grader Service <https://github.com/TU-Wien-dataLAB/Grader-Service>`!
 
@@ -7,7 +5,7 @@ Developer Guide provides developers with comprehensive software information, whi
 
 Grader Service offers lecturers and students a well integrated teaching environment for data science, machine learning and programming classes.
 
-.. image:: ./static/agrader_index.gif
+.. image:: ./static/grader_index.gif
 
 The application consists of three main components:
 
