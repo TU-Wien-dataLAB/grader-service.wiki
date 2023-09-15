@@ -14,11 +14,3 @@ The application consists of three main components:
 * **Grader Convert** implements the generation of gradable notebooks, automatic grading of said notebooks and creation of feedback files and is a dependency of both the service and the extension.
 
 
-Table of Contents
-------------------
-
-.. toctree::
-   :maxdepth: 2
-
-   Installation
-   Grader Labextension

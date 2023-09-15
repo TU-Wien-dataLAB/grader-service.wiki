@@ -45,7 +45,7 @@ Installing from Source
 
 In order to locally install Grader Service make sure to clone this project on your machine or download `zip file <https://github.com/TU-Wien-dataLAB/Grader-Service/archive/refs/heads/main.zip/>`_
 
-Lokal installation
+Local installation
 ^^^^^^^^^^^^^^^^^^
 
 Once you have your local copy of Grader Service repository navigate to ``graderservice`` directory  and run:
