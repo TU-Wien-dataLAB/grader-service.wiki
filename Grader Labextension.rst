@@ -67,7 +67,7 @@ Development Installation
 
 
 .. warning:: 
-    You will need NodeJS to build the extension package. Make sure you have installed all :ref:`requirements <installation-requirements>` before building the extension package.
+    You will need NodeJS to build the extension package. Make sure you have installed all :ref:`installation-requirements` before building the extension package.
 
 
 .. note:: 
