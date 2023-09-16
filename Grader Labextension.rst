@@ -6,7 +6,7 @@ Students who are enrolled in a lecture that uses Jupyter as a service can work o
 
 This extension is composed of a Python package named ``grader_labextension`` for the server extension and a NPM package named ``grader-labextension`` for the frontend extension.
 
-To install Grader Labextension, make sure you have JupyterLab installed on your machine. (If you followed the :doc:`Installation Guide <./Installation>`, this requirement is already satisfied).
+To install Grader Labextension, make sure you have JupyterLab installed on your machine. (If you followed the `Installation Guide <https://github.com/TU-Wien-dataLAB/Grader-Service/wiki/Installation>`_, this requirement is already satisfied).
 
 Requirements
 -------------
@@ -67,7 +67,7 @@ Development Installation
 
 
 .. warning:: 
-    You will need NodeJS to build the extension package. Make sure you have installed all :ref:`installation-requirements` before building the extension package.
+    You will need NodeJS to build the extension package. Make sure you have installed all `Requiremenst <https://github.com/TU-Wien-dataLAB/Grader-Service/wiki/Grader-Labextension#development-installation>`_ before building the extension package.
 
 
 .. note:: 
