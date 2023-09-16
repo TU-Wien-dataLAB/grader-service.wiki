@@ -67,7 +67,7 @@ Development Installation
 
 
 .. warning:: 
-    You will need NodeJS to build the extension package. Make sure you have installed all `Requiremenst <https://github.com/TU-Wien-dataLAB/Grader-Service/wiki/Grader-Labextension#development-installation>`_ before building the extension package.
+    You will need NodeJS to build the extension package. Make sure you have installed all `Requirements <https://github.com/TU-Wien-dataLAB/Grader-Service/wiki/Installation#installation-requirements>`_ before building the extension package.
 
 
 .. note:: 
