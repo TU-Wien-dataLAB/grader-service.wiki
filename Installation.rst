@@ -1,6 +1,6 @@
 Before installing the Grader Service on your machine, make sure to meet the following requirements:
 
-.. installation-requirements:
+.. _installation-requirements:
 .. code-block:: bash
 
     JupyterHub
