@@ -2,7 +2,7 @@
 interacting with the user interface (both in instructor and student modes), and offers an interactive view of the Grader Service OpenAPI specification.
 
 For generating our documentation we are using `Sphinx python Documentation Generator <https://www.sphinx-doc.org/en/master/>`_. To work and contribute to documentation of Grader Service navigate to 
-`docs/` directory. 
+``docs/`` directory. 
 
 Requirements
 -------------
@@ -30,7 +30,7 @@ All of the files are in the reStructuredText (.rst) format. To become familiar w
 
 In the ``_static/`` directory, you will find all static attributes of the documentation, including used pictures, custom CSS, and `OpenAPI Schemas <https://github.com/TU-Wien-dataLAB/Grader-Service/wiki/Sphinx-Documentation#update-api-documentation>`_.
 
-In the ``source`` directory, there is an essential file named ``conf.py.`` It controls how Sphinx processes your documents and is executed as a Python source file. For more in-depth information about the configuration, you can read it `here <https://www.sphinx-doc.org/en/master/usage/configuration.html>`_.
+In the ``source`` directory, there is an essential file named ``conf.py``. It controls how Sphinx processes your documents and is executed as a Python source file. For more in-depth information about the configuration, you can read it `here <https://www.sphinx-doc.org/en/master/usage/configuration.html>`_.
 
 Relevant parts of configuration
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
