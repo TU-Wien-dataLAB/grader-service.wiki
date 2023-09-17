@@ -1,13 +1,13 @@
 `Read The Docs Grader Service Documentation <https://grader-service.readthedocs.io/en/latest/>`_ provides users of the Grader Service application with all the relevant details for installing Grader Service, 
 interacting with the user interface (both in instructor and student modes), and offers an interactive view of the Grader Service OpenAPI specification.
 
-For generating our documentation we are using `Sphinx python Documentation Generator <https://www.sphinx-doc.org/en/master/>`. To work and contribute to documentation of Grader Service navigate to 
+For generating our documentation we are using `Sphinx python Documentation Generator <https://www.sphinx-doc.org/en/master/>`_. To work and contribute to documentation of Grader Service navigate to 
 `docs/` directory. 
 
 Requirements
 -------------
 
- To create documentation using `Sphinx`, you must first install it along with the following packages:
+To create documentation using `Sphinx`, you must first install it along with the following packages:
  
  .. code-block:: bash
 
