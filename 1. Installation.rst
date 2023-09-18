@@ -197,7 +197,7 @@ The last thing we have to configure is the server-side of the JupyterLab plugin 
     c.RequestService.url = "http://127.0.0.1:4010"
 
 Alias for starting Grader Service
-----------------------------------
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Create a ``configs`` directory where you are going to store your ``jupyter_hub_config.py`` and ``grader_service_config.py`` files. In the example below, the ``configs`` directory is located in the ``work`` directory, where the ``graderservice`` directory is also stored.
 
