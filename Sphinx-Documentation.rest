@@ -128,7 +128,7 @@ This file contains a sript, which renders the interactive API view based on ``gr
     });
 
 
-API models can be added or updated in ``_openapi/schemas.yml``. If you updated ``schemas.yml``, Rest API documentation will be updated automatically. If you don't see your changes when serving documentation HTML files, make sure to delete cokies. It also could take some time for API interactive view to be generated.
+API models can be added or updated in ``_openapi/schemas.yml``. If you updated ``schemas.yml``, Rest API documentation will be updated automatically. If you don't see your changes when serving documentation HTML files, make sure to delete cookies. It also could take some time for API interactive view to be generated.
 
 
 Publishing documentation
