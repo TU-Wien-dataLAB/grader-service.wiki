@@ -16,6 +16,7 @@ The application consists of three main components:
 Table of Contents
 ------------------
 
-* `Installation <https://github.com/TU-Wien-dataLAB/Grader-Service/wiki/Installation>`_
-* `Grader Labextension <https://github.com/TU-Wien-dataLAB/Grader-Service/wiki/Grader-Labextension>`_
-* `Sphinx Documentation <https://github.com/TU-Wien-dataLAB/Grader-Service/wiki/Sphinx-Documentation>`_
+* `Installation <https://github.com/TU-Wien-dataLAB/Grader-Service/wiki/1.-Installation>`_
+* `Grader Labextension <https://github.com/TU-Wien-dataLAB/Grader-Service/wiki/2.-Grader-Labextension>`_
+* `Sphinx Documentation <https://github.com/TU-Wien-dataLAB/Grader-Service/wiki/3.-Sphinx-Documentation>`_
+* `Sphinx Documentation <https://github.com/TU-Wien-dataLAB/Grader-Service/wiki/4.-Github-Wiki>`_
