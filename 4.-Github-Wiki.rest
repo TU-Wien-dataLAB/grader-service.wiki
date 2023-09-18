@@ -41,7 +41,6 @@ The Home page is an essential part of GitHub Wiki, and its name shouldn't be cha
 Cross referencing 
 ^^^^^^^^^^^^^^^^^
 
-Referencing here won't function the same way as in Sphinx Documentation. For example in Sphinx you could have a file named ``Installation.rst`` and want to reference its part about requirements in another file named ``Grader-Labextension.rst`` the usual way:
 Referencing here won't function the same way as in Sphinx Documentation. For example, in Sphinx, you could have a file named ``Installation.rst`` and want to reference its part about requirements in another file named ``Grader-Labextension.rst`` the usual way:
 
 .. code-block:: reStructuredText
