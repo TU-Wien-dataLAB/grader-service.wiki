@@ -8,9 +8,13 @@ Before installing the Grader Service on your machine, make sure to meet the foll
 
 .. code-block:: bash
 
+    # Python is needed for all packages
+    
+    Python>=3.10
+
+    # For Grader labextension you wil need:
     JupyterHub
     JupyterLab
-    Python>=3.10
     pip
     Node.js>=12
     npm
