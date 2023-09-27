@@ -12,7 +12,7 @@ Before installing the Grader Service on your machine, make sure to meet the foll
     
     Python>=3.10
 
-    # For Grader labextension you wil need:
+    # For Grader labextension you will need:
     JupyterHub
     JupyterLab
     pip
