@@ -19,10 +19,10 @@ Grader service uses a loose variant of semantic versioning ([SEMVER](https://sem
 
 Grader service release numbers are made up of ``MAJOR.MINOR.PATCH``. Due to the involvement of three packages in semantic versioning, special consideration has gone into implementing versioning for the grader service.
 
-The API to base the versioning on is defined by the REST API of the Grader Service and the output schema of Grader Convert. Any backward-incompatible change to the REST API of the Grader Service will incur a breaking change to the overall API. Furthermore, Grader Convert defines a secondary API where any backward-incompatible change in the schema of the output of Grader Convert (JSON files) will also lead to breaking changes in the API. 
+The API to base the versioning on is defined by the REST API of the Grader Service and the output schema of Grader Convert. Any backward-incompatible change to the REST API of the Grader Service incurs a breaking change to the overall API. Furthermore, Grader Convert defines a secondary API where any backward-incompatible change in the schema of the output of Grader Convert (JSON files) will also lead to breaking changes in the API. 
 
 > [!NOTE]  
-> Changes in the REST API between the frontend and Labextension backend are encapsulated in a single package so do not affect the overall API.
+> Changes in the REST API between the frontend and Labextension backend are encapsulated in a single package and do not affect the overall API.
 
 In the initial development phase (versions ``0.y.z``), `PATCH` versions are incremented when bug fixes and API backward-compatible features are introduced. `MINOR` versions MUST be incremented if any breaking API changes are introduced. `MINOR` versions MAY be incremented if substantial new functionality or improvements are introduced.
 
@@ -30,17 +30,17 @@ Following the public release (versions ``1.0.0`` and above), `PATCH` versions ar
 
 ### Version Compatibility
 
-In the initial development phase (versions ``0.y.z``), the packages are compatible if their minor versions match. For example, lab extension release `0.4.13` is compatible with grader service release `0.4.2` and incompatible with grader service release `0.5.0`.
+In the initial development phase (versions ``0.y.z``), the packages are compatible if their minor versions match. For example, lab extension release `0.4.13` is compatible with grader service release `0.4.2` and incompatible with Grader Service release `0.5.0`.
 
-Following the public release (versions `1.0.0` and above), the packages are compatible if their major versions match. For example, lab extension release `1.4.13` is compatible with grader service release `1.1.2` and incompatible with grader service release `2.0.0`.
+Following the public release (versions `1.0.0` and above), the packages are compatible if their major versions match. For example, Labextension release `1.4.13` is compatible with grader service release `1.1.2` and incompatible with Grader Service release `2.0.0`.
 
 ## Releases
 
-Grader service follows no fixed release schedule. Releases are tracked with milestones to which relevant issues are assigned. All issues assigned to a milestone have to be completed before a release is made. Issues can be moved to milestones for a delayed release or prioritized by moving them to milestones of earlier releases. If an issue is being worked on it has to be assigned to a milestone, otherwise, it can also have no milestone (backlog).
+Grader service follows no fixed release schedule. Releases are tracked with milestones to which relevant issues are assigned. All issues assigned to a milestone have to be completed before a release is made. Issues can be moved to later milestones for a delayed release or prioritized by moving them to milestones of earlier releases. If an issue is being worked on it has to be assigned to a milestone, otherwise, it can also have no milestone (backlog).
 
 Branches for issues are created from the `main` branch and are merged into the `main` branch via a pull request when the corresponding issue has been completed. The main branch represents a consistent state of the project where each component is functional and compatible with all other components of the system.
 
-Releases are exclusively created from the `main` branch and are tagged as such. From a specific tag, a Github release is created that contains the changelog of the release based on the milestone. Following the release of a minor or major version which all packages have to follow, a single release is created for all independent releases.
+Releases are exclusively created from the `main` branch and are tagged as such. From a specific tag, a Github release is created that contains the changelog of the release based on the milestone of that release. Following the release of a minor or major version which all packages have to follow, a single release is created for all independent releases.
 
 ## Table of Contents
 
