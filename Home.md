@@ -26,7 +26,7 @@ The API to base the versioning on is defined by the REST API of the Grader Servi
 
 In the initial development phase (versions ``0.y.z``), `PATCH` versions are incremented when bug fixes and API backward-compatible features are introduced. `MINOR` versions MUST be incremented if any breaking API changes are introduced. `MINOR` versions MAY be incremented if substantial new functionality or improvements are introduced.
 
-Following the public release (versions ``1.0.0`` and above), `PATCH` versions are incremented when bug fixes are introduced. `MINOR` versions MUST be incremented if backward-compatible features or functionality are introduced. `MAJOR` versions MUST be incremented if any API-breaking changes are introduced.
+Following the public release (versions ``1.0.0`` and above), `PATCH` versions are incremented when bug fixes are introduced. `MINOR` versions MUST be incremented if backward-compatible features or functionality are introduced. `MAJOR` versions MUST be incremented if any breaking API changes are introduced.
 
 ### Version Compatibility
 
