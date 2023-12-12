@@ -36,7 +36,7 @@ Following the public release (versions `1.0.0` and above), the packages are comp
 
 ## Releases
 
-Grader service follows no fixed release schedule. Releases are tracked with milestones to which relevant issues are assigned. All issues assigned to a milestone have to be completed before a release is made. Issues can be moved to milestones for a delayed release or prioritized by moving them to milestones of earlier releases. If an issue is being worked on it has to be assigned to a milestone, otherwise, it can also be assigned to no milestone (backlog).
+Grader service follows no fixed release schedule. Releases are tracked with milestones to which relevant issues are assigned. All issues assigned to a milestone have to be completed before a release is made. Issues can be moved to milestones for a delayed release or prioritized by moving them to milestones of earlier releases. If an issue is being worked on it has to be assigned to a milestone, otherwise, it can also have no milestone (backlog).
 
 Branches for issues are created from the main branch and are merged into the main branch via a pull request when the corresponding issue has been completed. The main branch represents a consistent state of the project where each component is functional and compatible with all other components of the system.
 
