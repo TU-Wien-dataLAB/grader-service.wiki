@@ -19,7 +19,7 @@ Grader service uses a loose variant of semantic versioning ([SEMVER](https://sem
 
 Grader service release numbers are made up of ``MAJOR.MINOR.PATCH``. Due to the involvement of three packages in semantic versioning, special consideration has gone into implementing versioning for the grader service.
 
-The API to base the versioning on is defined by the REST API of the Grader Service and the output schema of Grader Convert. Any backward-incompatible change to the REST API of the grader service will incur a breaking change to the overall API. Furthermore, Grader Convert defines a secondary API where any backward-incompatible change in the schema of the output of Grader Convert (JSON files) will also lead to breaking changes in the API. 
+The API to base the versioning on is defined by the REST API of the Grader Service and the output schema of Grader Convert. Any backward-incompatible change to the REST API of the Grader Service will incur a breaking change to the overall API. Furthermore, Grader Convert defines a secondary API where any backward-incompatible change in the schema of the output of Grader Convert (JSON files) will also lead to breaking changes in the API. 
 
 > [!NOTE]  
 > Changes in the REST API between the frontend and Labextension backend are encapsulated in a single package so do not affect the overall API.
