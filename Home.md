@@ -34,6 +34,14 @@ In the initial development phase (versions ``0.y.z``), the packages are compatib
 
 Following the public release (versions `1.0.0` and above), the packages are compatible if their major versions match. For example, lab extension release `1.4.13` is compatible with grader service release `1.1.2` and incompatible with grader service release `2.0.0`.
 
+## Releases
+
+Grader service follows no fixed release schedule. Releases are tracked with milestones to which relevant issues are assigned. All issues assigned to a milestone have to be completed before a release is made. Issues can be moved to milestones for a delayed release or prioritized by moving them to milestones of earlier releases.
+
+Branches for issues are created from the main branch and are merged into the main branch via a pull request when the corresponding issue has been completed. The main branch represents a consistent state of the project where each component is functional and compatible with all other components of the system.
+
+Releases are exclusively created from the main branch and are tagged as such. From a specific tag, a Github release is created that contains the changelog of the release based on the milestone. Following the release of a minor or major version which all packages have to follow, a single release is created for all independent releases.
+
 ## Table of Contents
 
 * [Installation](https://github.com/TU-Wien-dataLAB/Grader-Service/wiki/1.-Installation>)
