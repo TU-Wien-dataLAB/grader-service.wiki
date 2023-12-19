@@ -42,6 +42,20 @@ Branches for issues are created based on the `main` branch and are merged into t
 
 Before a release, the branch of that release gets merged into `main`. Releases are exclusively created from the `main` branch and are tagged as such. From a specific tag, a Github release is created which triggers the necessary publish actions. This Github release contains the changelog of the corresponding milestone.
 
+### Bumping Versions
+
+Grader Service uses `tbump` to manage the version numbers of all packages. In the directory of the respective package (`grader_convert`, `grader_service`, or `grader_labextension`) you can check the current version of the package by running the following command:
+``` shell
+tbump current-version
+```
+
+To change the version number run:
+``` shell
+tbump <new-version>
+```
+
+This will automatically do two things: change the version in all the necessary files and create and push a git tag with the correct name. Based on this git tag a GitHub release can be created.
+
 ## Table of Contents
 
 * [Installation](https://github.com/TU-Wien-dataLAB/Grader-Service/wiki/1.-Installation>)
