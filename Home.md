@@ -40,7 +40,7 @@ Grader service follows no fixed release schedule. Releases are tracked with mile
 
 Branches for issues are created based on the `main` branch and are merged into the release branch of the corresponding milestone via a pull request when the issue has been completed. The `main` branch represents a consistent state of the project where each component is functional and compatible with all other components of the system.
 
-Before a release, the branch of that release gets merged into `main`. Releases are exclusively created from the `main` branch and are tagged as such. From a specific tag, a Github release is created that contains the changelog of that release based on the corresponding milestone. Following the release of a minor or major version which all packages have to follow, a single release is created for all independent releases.
+Before a release, the branch of that release gets merged into `main`. Releases are exclusively created from the `main` branch and are tagged as such. From a specific tag, a Github release is created which triggers the necessary publish actions. This Github release contains the changelog of the corresponding milestone.
 
 ## Table of Contents
 
