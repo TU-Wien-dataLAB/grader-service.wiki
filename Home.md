@@ -66,7 +66,7 @@ tbump 1.2.0 --only-patch
 > [!NOTE]  
 > The Chart version can be different from the Grader Service Version!
 
-We can now update the Grader Service and push the relevant git tag:
+We can now update the Grader Service version:
 ``` shell
 cd ../../grader_service
 tbump 1.5.3
