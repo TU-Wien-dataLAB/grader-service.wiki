@@ -43,6 +43,8 @@ Branches for issues are created based on the `main` branch and are merged into t
 
 Before a release, the branch of that release gets merged into `main`. Releases are exclusively created from the `main` branch and are tagged as such. From a specific tag, a Github release is created which triggers the necessary publish actions. This Github release contains the changelog of the corresponding milestone.
 
+When a release is made, the `appVersion` of the Helm Chart is automatically updated. To release the new version in the helm package, the chart release version has to be incremented as well.
+
 ### Bumping Versions
 
 Grader Service uses `tbump` to manage the version numbers of all packages. In the directory of the respective package (`grader_convert`, `grader_service`, or `grader_labextension`) you can check the current version of the package by running the following command:
@@ -53,6 +55,21 @@ tbump current-version
 To change the version number run:
 ``` shell
 tbump <new-version>
+```
+
+As an example we want to create a new release with version `1.5.3` of Grader Service. We know we want to also create a chart release so we first increment that without any git actions (`--only-patch`):
+``` shell
+cd charts/grader-service
+tbump 1.2.0 --only-patch
+```
+
+> [!NOTE]  
+> The Chart version can be different from the Grader Service Version!
+
+We can now update the Grader Service and push the relevant git tag:
+``` shell
+cd ../../grader_service
+tbump 1.5.3
 ```
 
 This will automatically do two things: change the version in all the necessary files and create and push a git tag with the correct name. Based on this git tag a GitHub release can be created.
