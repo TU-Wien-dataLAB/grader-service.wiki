@@ -64,7 +64,7 @@ tbump 1.2.0 --only-patch
 ```
 
 > [!NOTE]  
-> The Chart version can be different from the Grader Service Version!
+> The Chart version can be different from the Grader Service version!
 
 We can now update the Grader Service version:
 ``` shell
