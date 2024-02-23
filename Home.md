@@ -68,7 +68,7 @@ tbump 1.2.0 --only-patch
 
 We can now update the Grader Service version:
 ``` shell
-cd ../../grader_service
+cd ../..
 tbump 1.5.3
 ```
 
