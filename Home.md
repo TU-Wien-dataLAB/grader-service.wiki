@@ -57,10 +57,10 @@ To change the version number run:
 tbump <new-version>
 ```
 
-As an example we want to create a new release with version `1.5.3` of Grader Service. We know we want to also create a chart release so we first increment that without any git actions (`--only-patch`):
+As an example we want to create a new release with version `1.5.3` of Grader Service. We know we want to also create a chart release so we first increment that without without creating a tag (`--no-tag`):
 ``` shell
 cd charts/grader-service
-tbump 1.2.0 --only-patch
+tbump 1.2.0 --no-tag
 ```
 
 > [!NOTE]  
