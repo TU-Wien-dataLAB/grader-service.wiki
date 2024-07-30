@@ -7,7 +7,7 @@ Grader Service offers lecturers and students a well-integrated teaching environm
 
 ![grader in action](./static/grader_index.gif)
 
-The application consists of three main components:
+The application consists of two main components:
 
 * **Grader Service** provides REST endpoints to create, read, update, delete and grade assignments. It also integrates a git service from which lecturers can pull and push to collaborate on the assignment creation and store student submissions. The Grader Service package also includes **Grader Convert**, which implements the generation of gradable notebooks, automatic grading of said notebooks and creation of feedback files and is a dependency of both the service and the extension.
 
