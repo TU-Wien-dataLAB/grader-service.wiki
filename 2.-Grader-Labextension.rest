@@ -315,7 +315,7 @@ Manual release as Python package
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 This extension can be distributed as Python packages. All of the Python
-packaging instructions are in the `pyproject.toml <https://github.com/TU-Wien-dataLAB/Grader-Service/blob/main/grader_labextension/pyproject.toml>`_ file to wrap your extension in a Python package. 
+packaging instructions are in the `pyproject.toml <https://github.com/TU-Wien-dataLAB/grader-labextension/blob/main/pyproject.toml>`_ file to wrap your extension in a Python package. 
 Before generating a package, you first need to install some tools:
 
 .. note::
