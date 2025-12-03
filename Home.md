@@ -74,6 +74,35 @@ tbump 1.5.3
 
 This will automatically do two things: change the version in all the necessary files and create and push a git tag with the correct name. Based on this git tag a GitHub release can be created.
 
+
+## Contributing
+
+We welcome contributions to the Grader Service project!
+
+### Pull Request Workflow
+
+0. **Create a GitHub issue**: Create an issue and describe what your planned contribution would be (e.g. fixing a bug, implementing a new feature, etc.). It may turn out that we are already working on the fix, or that the proposed feature would be incompatible with our priorities, etc.
+1. **Fork and Clone**: Fork the repository and clone it to your local machine.
+2. **Create a Branch**: Create a descriptive branch for your changes (e.g., ``fix/authentication-issue`` or ``feature/grading-improvements``). Start the branch off the `main` - or, if the contribution should be included in the next release, from the `release-x.x.x` branch.
+3. **Make Changes**: Implement your changes. Make sure the code is properly formatted: run the `pre-commit` hooks. We use [Conventional Commits specfication](https://www.conventionalcommits.org/en/v1.0.0/) for commit messages.
+4. **Tests**: Ensure that the existing tests do not fail. For new code, write new tests. When fixing a bug, feel free to add a regression test or two. Test that neither the [local installation](https://grader-service.readthedocs.io/en/latest/installation/local/local.html) nor the [docker compose setup](https://grader-service.readthedocs.io/en/latest/installation/docker.html) broke.
+5. **Documentation**: If necessary, update the documentation.
+6. **Submit Pull Request**: Open a pull request to the `release-x.x.x` branch. Provide a clear description of your changes. Link the PR to the GitHub issue.
+
+### Code Review
+
+#### General rules
+
+* **No Unreviewed Merges**: Never merge code that hasn't been reviewed and **approved** by at least one other contributor
+* **No Self-Merging**: Never merge your own pull request unless explicitly asked to do so by the reviewer
+* **CI/CD Requirements**: All automated tests must pass before a PR can be considered for merge
+* **In case of merge conflicts**: The developer is responsible for solving conflicts preventing the merge, preferably before the PR is submitted for review
+
+#### Code review process
+
+<img width="714" height="595" alt="image" src="https://github.com/user-attachments/assets/af2a22da-47b9-4f6d-bda4-c7ce28d7eb47" />
+
+
 ## Table of Contents
 
 * [Installation](https://github.com/TU-Wien-dataLAB/Grader-Service/wiki/1.-Installation>)
